@@ -1,1 +1,26 @@
 hash-format = "sha256"
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "94ab6e5087d2611affab953f3e7d368dcb860e99d6bcd4d360f7876101683ecf"
+metafile = true
+
+[[files]]
+file = "mods/techreborn.pw.toml"
+hash = "bbae25bd11dcdcaeadeb8633abdf976586f3b9f792212e9348034f5efca1398b"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "84267ab7d962c58be573737a4bd8a12fe53273cfa522d8323e7e0c2347ed059d"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "11753ff4740122b98d7b0aae3eccda9a4ff289c23448c7abfd0c8dbc425b10c7"
+metafile = true

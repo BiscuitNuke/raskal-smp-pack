@@ -1,13 +1,13 @@
 name = "Raskal SMP"
 author = "Kieran"
-version = "2026.12.16"
+version = "2026.12.17"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = ""
+hash = "64ebfcc303bbef68c58260cd8c20f055d76f9f704ed11c91ab2a27e076648fd6"
 
 [versions]
-fabric = "0.19.5"
+fabric = "0.20.1"
 minecraft = "26.3"
