@@ -14,7 +14,8 @@ To play, read [players/README.md](players/README.md).
 | 05:05 | raskal-amp01   | Checks the signature and the hashes, installs the new mods in a sandbox, puts them in place. |
 | 05:15 | AMP scheduler  | Warns players, restarts the server. |
 | 05:25 | raskal-amp01   | Checks the server started. If it did not, puts the old mods back and restarts. |
-| Launch | Player's Prism | Syncs mods from `main` before the game starts. |
+| Hourly :50 | raskal-git01 | Moves the `live` branch to the release the server runs. |
+| Launch | Player's Prism | Syncs mods from `live` before the game starts, so players never get ahead of the server. |
 
 Discord `#raskal-ops` gets a message from each step.
 
@@ -42,12 +43,16 @@ packwiz remove <slug>
 Then delete its line in `mods.txt`, commit, and push. Do not remove world generation mods
 (Tectonic, Terralith) from a world that uses them.
 
-## Change the Minecraft version
+## Minecraft version moves
 
-The nightly job posts a readiness report when a newer Minecraft version is out. It lists
-the mods that have a build for it. When all of them do:
+This is automatic. The nightly job moves the pack to the newest Minecraft release when:
 
-1. Take an AMP backup.
-2. On a machine with packwiz: `packwiz migrate minecraft <version>`, commit, push.
-3. In AMP, set the Minecraft version to the same value.
-4. Tell the players to set the same version in Prism.
+- every mod has a Fabric build for it,
+- the release is at least 3 days old (`MC_COOLDOWN_DAYS` on raskal-git01),
+- no mod is held (`slug@...` in `mods.txt`),
+- the server runs the current pack.
+
+Then raskal-amp01 stops the server, snapshots every world, switches AMP to the new version,
+and starts it. If it does not start, the snapshot, the old mods and the old version come back,
+and that version stays blocked until `sudo raskal-smp-mods unblock`. Players get the new version
+only after the server is live on it. Turn this off with `AUTO_MC=no` in `/etc/raskal/smp-pack.env`.

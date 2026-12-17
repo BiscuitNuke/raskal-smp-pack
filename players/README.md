@@ -17,7 +17,7 @@ You need a Minecraft Java account and a spot on the whitelist. Ask Kieran.
 6. Edit → Settings → Custom commands → tick the box. In **Pre-launch command**, paste this line:
 
    ```
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/BiscuitNuke/raskal-smp-pack/main/pack.toml
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/BiscuitNuke/raskal-smp-pack/live/pack.toml
    ```
 
 7. Close the window and launch the instance. A small window installs the mods, then the game starts.
@@ -29,6 +29,9 @@ Launch the instance as usual. If a mod changed, it updates before the game start
 
 If you cannot join and the error lists mods, close the game and launch again.
 The server updates around 5:15 AM Eastern. Your launcher updates when you start the game.
+
+When the server moves to a new Minecraft version, a window asks to update the instance's
+Minecraft version. Click **Update**. If the game then crashes or will not join, launch it once more.
 
 Use this instance for Raskal SMP only. Extra mods can stop you from joining.
 Use a different instance for other mods.
