@@ -49,7 +49,7 @@ This is automatic. The nightly job moves the pack to the newest Minecraft releas
 
 - every mod has a Fabric build for it,
 - the release is at least 3 days old (`MC_COOLDOWN_DAYS` on raskal-git01),
-- no mod is held (`slug@...` in `mods.txt`),
+- no mod is held at one build (`slug@<file or version>` in `mods.txt`; `slug@release` does not count),
 - the server runs the current pack.
 
 Then raskal-amp01 stops the server, snapshots every world, switches AMP to the new version,

@@ -2,8 +2,11 @@
 # The nightly job on raskal-git01 adds each slug that is not in the pack yet,
 # with its required dependencies. Then it updates all mods that are not held.
 #
+# Follow releases only:      slug@release   (newest release build, never betas; nightly)
 # Hold a mod at one build:   slug@<jar file name>   or   slug@<Modrinth version number>
 # Release the hold:          remove the @... part
+# A hold blocks automatic Minecraft version moves. slug@release does not: it only needs a
+# release build for the new version.
 # Remove a mod:              delete its line, run "packwiz remove <slug>", and add its
 #                            mod ID to ALLOW_REMOVE on raskal-amp01. The server refuses
 #                            to drop a mod it runs until you do.
@@ -16,8 +19,9 @@ fabric-api
 fabric-language-kotlin
 
 # World generation
-# Tectonic 3.1.0+beta3 declares that it breaks Terralith. Hold 3.0.31 until a 3.1 release supports it.
-tectonic@tectonic-3.0.31-fabric-26.3.jar
+# Releases only: the 3.1.0 betas declare that they break Terralith. Tectonic says
+# compatibility comes back when 3.1.0 leaves beta.
+tectonic@release
 terralith
 lithostitched
 
