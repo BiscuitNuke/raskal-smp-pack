@@ -1,0 +1,17 @@
+# Raskal SMP mod list. One Modrinth project slug per line.
+# The nightly job on raskal-git01 adds each slug that is not in the pack yet,
+# with its required dependencies. Then it updates all mods.
+#
+# To add a mod: add its slug here and push. It goes live the next morning.
+# To remove a mod: delete its line, then run "packwiz remove <slug>" (see README).
+# Do not remove world generation mods from a world that already uses them.
+#
+# Use Modrinth projects only. The nightly job rejects downloads from other hosts.
+
+fabric-api
+tectonic
+terralith
+techreborn
+
+# Later:
+# distanthorizons

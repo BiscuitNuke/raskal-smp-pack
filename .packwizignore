@@ -1,0 +1,9 @@
+# Repo files that are not part of the modpack
+README.md
+mods.txt
+RELEASE
+RELEASE.sig
+installer.lock
+players/
+.DS_Store
+.gitignore
