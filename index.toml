@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
+hash = "bcc2fee71fdfe0d65c32796092ad7874d2cec86583a2e69f9785a17ca0df9765"
 metafile = true
 
 [[files]]
@@ -52,7 +52,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "9d7186830030641e6498c759cce2707fdf4691541bb69976ebc726882751d156"
+hash = "b15dabf547f9d7f6710f6286629c6a4877ee8f40b00142744efd38d843b5a079"
 metafile = true
 
 [[files]]

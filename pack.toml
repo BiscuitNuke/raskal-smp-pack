@@ -1,12 +1,12 @@
 name = "Raskal SMP"
 author = "Kieran"
-version = "2026.12.17"
+version = "2026.12.19"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6ed7349557e71212817a787724eff3ca4892aac0a596876a011475b771be405b"
+hash = "b774918a030e86f2cf218f840c3dab3075efb76e57c710f5a507f513838511ba"
 
 [versions]
 fabric = "0.20.1"
